@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anonymous Resume Converter</title>
+</head>
+<body>
+    <main>
+        <h1>Anonymous Resume Converter</h1>
+        <p>Upload your resume to anonymize it.</p>
+
+        <form action="/upload" method="post" enctype="multipart/form-data">
+            <div>
+                <label for="resume-upload">Upload Resume (PDF or DOCX)</label>
+                <input type="file" id="resume-upload" name="resume" accept=".pdf,.docx" required>
+            </div>
+            <br>
+            <button type="submit">Anonymize Resume</button>
+        </form>
+    </main>
+</body>
+</html>
