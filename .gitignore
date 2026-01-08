@@ -1,0 +1,38 @@
+# Secrets
+.env
+.env.*
+! .env.example
+*.pem
+*.key
+*.cert
+*.pfx
+secrets.json
+service_account.json
+creds.json
+credentials.json
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+build/
+coverage/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+.env/
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
