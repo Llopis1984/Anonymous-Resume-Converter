@@ -1,0 +1,42 @@
+# Node.js
+node_modules/
+dist/
+build/
+coverage/
+.npm/
+npm-debug.log
+yarn-error.log
+pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+
+# Secrets & Environment Variables
+.env
+.env.*
+! .env.example
+*.pem
+*.key
+*.cer
+*.crt
+id_rsa
+id_rsa.pub
+
+# OS Files
+.DS_Store
+Thumbs.db
+.fseventsd
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
