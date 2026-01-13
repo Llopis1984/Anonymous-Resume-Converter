@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anonymous Resume Converter</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        line-height: 1.5;
+        max-width: 600px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        color: #333;
+      }
+      h1 {
+        margin-bottom: 1rem;
+      }
+      .form-group {
+        margin-bottom: 1rem;
+      }
+      label {
+        display: block;
+        margin-bottom: 0.5rem;
+        font-weight: 500;
+      }
+      button {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+        cursor: pointer;
+        background-color: #2563eb;
+        color: white;
+        border: none;
+        border-radius: 4px;
+      }
+      button:hover {
+        background-color: #1d4ed8;
+      }
+      button:disabled {
+        background-color: #9ca3af;
+        cursor: not-allowed;
+      }
+      .status-message {
+        margin-top: 1rem;
+        padding: 0.75rem;
+        border-radius: 4px;
+      }
+      .status-message:empty {
+        display: none;
+      }
+      .status-success {
+        background-color: #dcfce7;
+        color: #166534;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Anonymous Resume Converter</h1>
+      <p>Upload your resume to remove personal identifiable information.</p>
+
+      <form id="upload-form">
+        <div class="form-group">
+          <label for="resume">Select Resume (PDF or DOCX)</label>
+          <input type="file" id="resume" name="resume" accept=".pdf,.docx" required />
+        </div>
+
+        <button type="submit" id="submit-btn">
+          Anonymize Resume
+        </button>
+      </form>
+
+      <div id="status" role="status" aria-live="polite" class="status-message"></div>
+    </main>
+
+    <script>
+      const form = document.getElementById('upload-form');
+      const statusDiv = document.getElementById('status');
+      const submitBtn = document.getElementById('submit-btn');
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        // UX: Disable button to prevent double submission
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Processing...';
+        statusDiv.className = 'status-message';
+        statusDiv.textContent = '';
+
+        try {
+          // Simulate processing delay
+          await new Promise(resolve => setTimeout(resolve, 1500));
+
+          statusDiv.textContent = 'Resume anonymized successfully! (Simulation)';
+          statusDiv.classList.add('status-success');
+          form.reset();
+        } catch (error) {
+          statusDiv.textContent = 'Error processing resume. Please try again.';
+          statusDiv.style.backgroundColor = '#fee2e2';
+          statusDiv.style.color = '#991b1b';
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Anonymize Resume';
+        }
+      });
+    </script>
+  </body>
+</html>
