@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anonymous Resume Converter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Anonymous Resume Converter</h1>
+      <p>
+        Protect your privacy by stripping PII from your resume before sharing.
+      </p>
+    </header>
+
+    <main class="app-main">
+      <form class="upload-form" id="converter-form">
+        <div class="form-group">
+          <label for="resume-upload" class="label-heading">
+            Upload your Resume
+          </label>
+          <p id="file-hint" class="hint-text">
+            Accepted formats: PDF, DOCX (Max 5MB)
+          </p>
+          <input
+            type="file"
+            id="resume-upload"
+            accept=".pdf,.docx"
+            aria-describedby="file-hint"
+            required
+            class="file-input"
+          />
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn-primary" id="convert-btn">
+            <span>Anonymize Resume</span>
+          </button>
+        </div>
+      </form>
+
+      <div
+        id="status-area"
+        role="status"
+        aria-live="polite"
+        class="status-area"
+      ></div>
+    </main>
+
+    <footer class="app-footer">
+      <p>
+        Processing happens locally in your browser. No data leaves your device.
+      </p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
