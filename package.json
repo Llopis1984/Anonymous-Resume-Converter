@@ -1,0 +1,13 @@
+{
+  "name": "anonymous-resume-converter",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "format": "prettier --write .",
+    "test": "echo \"No tests specified\" && exit 0",
+    "lint": "echo \"No linting specified\" && exit 0"
+  },
+  "devDependencies": {
+    "prettier": "^3.0.0"
+  }
+}
