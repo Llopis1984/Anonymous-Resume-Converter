@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anonymous Resume Converter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Anonymous Resume Converter</h1>
+    </header>
+    <main>
+      <section aria-labelledby="upload-heading">
+        <h2 id="upload-heading">Upload Resume</h2>
+        <form id="upload-form">
+          <div class="form-group">
+            <label for="resume-file">Select PDF Resume</label>
+            <input type="file" id="resume-file" accept=".pdf" required />
+          </div>
+          <div class="form-actions">
+            <button type="submit" id="convert-btn">
+              <span>Anonymize Resume</span>
+            </button>
+          </div>
+        </form>
+        <div id="status-message" role="status" aria-live="polite"></div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

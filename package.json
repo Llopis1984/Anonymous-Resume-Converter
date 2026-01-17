@@ -1,0 +1,12 @@
+{
+  "name": "anonymous-resume-converter",
+  "version": "1.0.0",
+  "description": "Anonymize resumes by removing PII",
+  "scripts": {
+    "format": "prettier --write .",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "devDependencies": {
+    "prettier": "^3.0.0"
+  }
+}
