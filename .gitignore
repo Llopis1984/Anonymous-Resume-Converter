@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build artifacts
+dist/
+build/
+coverage/
+
+# Environment variables & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# OS/Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Jules Journals - Ignore everything by default, allow specific files
+.jules/*
+!.jules/sentinel.md
+!.jules/palette.md
