@@ -1,0 +1,16 @@
+{
+  "name": "anonymous-resume-converter",
+  "version": "1.0.0",
+  "description": "Privacy-focused tool to anonymize resumes",
+  "scripts": {
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0",
+    "vitest": "^0.34.0"
+  },
+  "type": "module"
+}

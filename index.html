@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anonymous Resume Converter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Anonymous Resume Converter</h1>
+      <p>
+        Upload your resume to automatically remove personally identifiable
+        information.
+      </p>
+
+      <form id="upload-form">
+        <div class="form-group">
+          <label for="resume">Resume (PDF or DOCX)</label>
+          <input
+            type="file"
+            id="resume"
+            name="resume"
+            accept=".pdf,.docx"
+            required
+          />
+        </div>
+
+        <button type="submit" class="btn-primary">
+          <span class="btn-text">Anonymize Resume</span>
+        </button>
+      </form>
+
+      <div id="status-region" role="status" aria-live="polite"></div>
+    </main>
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
