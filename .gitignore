@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+dist/
+*.log
+.env
+.temp/
+verification/
+
+# Jules journals
+.jules/*
+!.jules/palette.md
+!.jules/sentinel.md
