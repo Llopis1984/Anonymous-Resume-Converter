@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anonymous Resume Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Anonymous Resume Converter</h1>
+    <p>Upload your resume to automatically remove personally identifiable information (PII).</p>
+
+    <form id="upload-form">
+      <div class="form-group">
+        <label for="resume-upload">
+          Upload Resume (PDF or DOCX) <span aria-hidden="true" style="color: var(--error)">*</span>
+        </label>
+        <input type="file" id="resume-upload" name="resume" accept=".pdf,.docx,.doc" required>
+        <p id="file-help" class="text-sm" style="margin-top: 0.5rem; font-size: 0.875rem;">
+          Max file size: 5MB. Your data is processed locally.
+        </p>
+      </div>
+
+      <button type="submit" id="submit-btn">
+        <span class="btn-text">Anonymize Resume</span>
+      </button>
+    </form>
+
+    <div id="status-message" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
