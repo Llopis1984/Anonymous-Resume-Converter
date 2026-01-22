@@ -1,0 +1,8 @@
+node_modules/
+.env
+dist/
+.DS_Store
+coverage/
+.jules/*
+!.jules/palette.md
+!.jules/sentinel.md
