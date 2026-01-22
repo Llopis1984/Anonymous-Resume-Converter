@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anonymous Resume Converter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Anonymous Resume Converter</h1>
+    </header>
+    <main>
+      <section aria-labelledby="upload-heading">
+        <h2 id="upload-heading">Upload Resume</h2>
+        <form id="upload-form">
+          <div class="form-group">
+            <label for="resume-upload" class="label-text"
+              >Select your resume (PDF or DOCX)</label
+            >
+            <input
+              type="file"
+              id="resume-upload"
+              name="resume"
+              accept=".pdf,.docx"
+              required
+              aria-describedby="file-help"
+            />
+            <small id="file-help"
+              >Max file size: 5MB. Your data is processed locally.</small
+            >
+          </div>
+          <button type="submit" id="process-btn">Process Resume</button>
+        </form>
+      </section>
+      <section id="status-region" aria-live="polite" role="status"></section>
+    </main>
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
