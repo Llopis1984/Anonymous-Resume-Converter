@@ -1,0 +1,7 @@
+node_modules/
+coverage/
+dist/
+*.log
+.DS_Store
+!.jules/palette.md
+!.jules/sentinel.md
