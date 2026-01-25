@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anonymous Resume Converter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Anonymous Resume Converter</h1>
+        <p class="subtitle">Securely remove PII from your resume.</p>
+      </header>
+
+      <form id="upload-form" class="upload-area">
+        <div class="drop-zone" id="drop-zone">
+          <input
+            type="file"
+            id="resume-upload"
+            name="resume"
+            accept=".pdf,.docx"
+            class="sr-only"
+            aria-describedby="file-hint"
+          />
+          <label for="resume-upload" class="drop-zone-label">
+            <span class="icon" aria-hidden="true">📄</span>
+            <span class="text">
+              <strong>Click to upload</strong> or drag and drop
+            </span>
+            <span id="file-hint" class="hint">PDF or DOCX (max 5MB)</span>
+          </label>
+        </div>
+      </form>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

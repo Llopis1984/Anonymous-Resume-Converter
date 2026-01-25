@@ -1,0 +1,123 @@
+:root {
+  --primary-color: #2563eb;
+  --primary-hover: #1d4ed8;
+  --bg-color: #f8fafc;
+  --text-color: #1e293b;
+  --border-color: #cbd5e1;
+  --focus-ring: 0 0 0 4px rgba(37, 99, 235, 0.2);
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.5;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+  padding: 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+header {
+  margin-bottom: 2rem;
+}
+
+h1 {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #0f172a;
+}
+
+.subtitle {
+  color: #64748b;
+}
+
+/* Accessible Hidden Input */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* Drop Zone Styles */
+.drop-zone {
+  border: 2px dashed var(--border-color);
+  border-radius: 8px;
+  padding: 0;
+  transition: all 0.2s ease;
+  background-color: #f8fafc;
+  cursor: pointer;
+  position: relative;
+}
+
+/* Focus State - The UX Improvement */
+/* Using :focus-within allows us to style the parent when the hidden input is focused */
+.drop-zone:focus-within {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: var(--focus-ring);
+  background-color: #eff6ff;
+}
+
+/* Drag Over State */
+.drop-zone.drag-active {
+  border-color: var(--primary-color);
+  background-color: #eff6ff;
+  transform: scale(1.01);
+}
+
+.drop-zone-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  padding: 3rem 2rem;
+  box-sizing: border-box;
+}
+
+.icon {
+  font-size: 2.5rem;
+}
+
+.text {
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: #475569;
+}
+
+.text strong {
+  color: var(--primary-color);
+}
+
+.hint {
+  font-size: 0.875rem;
+  color: #94a3b8;
+}
+
+/* Hover state */
+.drop-zone:hover {
+  border-color: #94a3b8;
+}
