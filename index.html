@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anonymous Resume Converter</title>
+    <meta name="description" content="Privacy-focused tool to anonymize your resume by removing PII.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <main role="main">
+            <h1>Anonymous Resume Converter</h1>
+            <p style="text-align: center; margin-bottom: 2rem; color: #64748b;">
+                Upload your resume (PDF or DOCX) to automatically remove personal identifiable information.
+            </p>
+
+            <form id="upload-form" action="#" method="POST" enctype="multipart/form-data">
+                <div class="drop-zone" id="drop-zone">
+                    <label for="file-upload">
+                        <span class="icon-placeholder" aria-hidden="true">📄</span>
+                        <span style="font-weight: 500; font-size: 1.1rem;">Drag & Drop your resume here</span>
+                        <span style="font-size: 0.875rem; color: #64748b; margin-top: 0.5rem;">or click to browse files</span>
+                    </label>
+                    <input type="file" id="file-upload" name="resume" class="visually-hidden" accept=".pdf,.docx,.doc" required>
+                </div>
+
+                <div class="file-info" role="status" aria-live="polite"></div>
+
+                <button type="submit">
+                    Anonymize Resume
+                </button>
+            </form>
+        </main>
+    </div>
+    <script src="app.js" type="module"></script>
+</body>
+</html>

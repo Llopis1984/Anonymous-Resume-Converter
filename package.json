@@ -1,0 +1,16 @@
+{
+  "name": "anonymous-resume-converter",
+  "version": "1.0.0",
+  "description": "Privacy-focused tool to anonymize resumes by removing PII.",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "resume",
+    "privacy",
+    "anonymizer"
+  ],
+  "author": "",
+  "license": "ISC"
+}
