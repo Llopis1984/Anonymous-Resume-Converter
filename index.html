@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anonymous Resume Converter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Anonymous Resume Converter</h1>
+      <p class="subtitle">
+        Securely remove personal information from your resume.
+      </p>
+    </header>
+
+    <main>
+      <form id="upload-form" aria-labelledby="upload-label">
+        <div class="upload-container" id="drop-zone">
+          <input
+            type="file"
+            id="file-input"
+            class="visually-hidden"
+            accept=".pdf,.docx"
+            aria-describedby="file-help"
+          />
+          <label for="file-input" id="upload-label">
+            <span class="upload-icon" aria-hidden="true">📄</span>
+            <span class="upload-text">Drag & drop your resume here</span>
+            <span class="upload-hint">or click to browse files</span>
+            <span class="file-types" id="file-help">Supports PDF and DOCX</span>
+          </label>
+        </div>
+        <div
+          id="file-info"
+          class="visually-hidden"
+          role="status"
+          aria-live="polite"
+        ></div>
+      </form>
+    </main>
+
+    <footer>
+      <p>
+        Privacy First: Files are processed locally and never leave your device.
+      </p>
+    </footer>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
