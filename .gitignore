@@ -1,0 +1,6 @@
+node_modules/
+verification/
+coverage/
+dist/
+*.log
+.DS_Store
