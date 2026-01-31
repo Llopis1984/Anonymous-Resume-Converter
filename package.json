@@ -1,0 +1,14 @@
+{
+  "name": "anonymous-resume-converter",
+  "version": "1.0.0",
+  "description": "Privacy-focused resume anonymizer",
+  "scripts": {
+    "format": "prettier --write ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "prettier": "^3.8.1"
+  }
+}
