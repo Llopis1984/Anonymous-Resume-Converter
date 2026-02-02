@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anonymous Resume Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Anonymous Resume Converter</h1>
+    <form id="upload-form">
+      <label for="file-upload" class="drop-zone" id="drop-zone">
+        <span class="drop-zone-text">Drag & drop your resume or click to browse</span>
+        <span class="drop-zone-hint" id="file-hint">Supported formats: PDF, DOCX</span>
+        <input
+          type="file"
+          id="file-upload"
+          name="resume"
+          accept=".pdf,.docx,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/msword"
+          class="visually-hidden"
+          aria-describedby="file-hint status-message"
+        >
+      </label>
+
+      <div id="file-info" class="file-info">
+        <!-- JS will populate this -->
+      </div>
+
+      <div role="status" aria-live="polite" id="status-message"></div>
+    </form>
+  </main>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
