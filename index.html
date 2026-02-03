@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anonymous Resume Converter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header role="banner">
+      <h1>Anonymous Resume Converter</h1>
+    </header>
+
+    <main id="main-content">
+      <form id="upload-form" aria-labelledby="form-title">
+        <h2 id="form-title" class="visually-hidden">Upload Resume</h2>
+
+        <div class="drop-zone" id="drop-zone">
+          <input
+            type="file"
+            id="file-upload"
+            name="resume"
+            class="visually-hidden"
+            accept=".pdf,.doc,.docx"
+            aria-describedby="file-help"
+          />
+          <label for="file-upload" class="drop-zone-content">
+            <svg
+              class="upload-icon"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"
+              ></path>
+            </svg>
+            <span class="text-lg font-medium"
+              >Click to upload or drag and drop</span
+            >
+            <span id="file-help" class="text-sm text-slate-500"
+              >PDF, DOC, or DOCX (Max 5MB)</span
+            >
+          </label>
+          <div
+            id="file-selection-status"
+            role="status"
+            aria-live="polite"
+          ></div>
+        </div>
+        <div id="error-container" class="error-message" role="alert"></div>
+      </form>
+    </main>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
