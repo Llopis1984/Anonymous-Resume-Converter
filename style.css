@@ -1,0 +1,143 @@
+:root {
+  --primary-color: #2563eb;
+  --bg-color: #f8fafc;
+  --text-color: #1e293b;
+  --border-color: #cbd5e1;
+  --focus-ring: 0 0 0 3px rgba(37, 99, 235, 0.5);
+  --error-color: #ef4444;
+  --success-color: #22c55e;
+}
+
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.5;
+  margin: 0;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: #64748b;
+  margin-bottom: 2rem;
+}
+
+/* Accessible Hiding */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Drop Zone */
+.drop-zone-container {
+  position: relative;
+}
+
+.drop-zone {
+  display: block;
+  border: 2px dashed var(--border-color);
+  border-radius: 0.75rem;
+  padding: 3rem 2rem;
+  background-color: white;
+  cursor: pointer;
+  transition:
+    border-color 0.2s,
+    background-color 0.2s,
+    transform 0.1s;
+}
+
+.drop-zone:hover {
+  border-color: var(--primary-color);
+  background-color: #f1f5f9;
+}
+
+/* Drag & Drop States */
+.drop-zone.drag-over {
+  border-color: var(--primary-color);
+  background-color: #eff6ff;
+  transform: scale(1.02);
+}
+
+/* Focus States */
+/* Apply focus styles to the label when the visually hidden input is focused */
+.drop-zone-container:focus-within .drop-zone {
+  outline: none;
+  box-shadow: var(--focus-ring);
+  border-color: var(--primary-color);
+}
+
+.drop-zone-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.icon {
+  font-size: 3rem;
+}
+
+.drop-text {
+  font-size: 1.125rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+.browse-link {
+  color: var(--primary-color);
+  text-decoration: underline;
+}
+
+.requirements-text {
+  font-size: 0.875rem;
+  color: #64748b;
+  margin: 0;
+}
+
+/* Status Area */
+#status-area {
+  margin-top: 1.5rem;
+  min-height: 1.5rem;
+  font-weight: 500;
+}
+
+.error-message {
+  color: var(--error-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.success-message {
+  color: var(--success-color);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drop-zone {
+    transition: none;
+  }
+}

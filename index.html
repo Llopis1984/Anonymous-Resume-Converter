@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anonymous Resume Converter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Anonymous Resume Converter</h1>
+        <p class="subtitle">
+          Securely anonymize your resume by removing personal identifiable
+          information.
+        </p>
+      </header>
+
+      <form id="upload-form" class="upload-form">
+        <div class="drop-zone-container">
+          <input
+            type="file"
+            id="file-input"
+            class="visually-hidden"
+            accept=".pdf,.docx,.doc"
+            aria-describedby="file-requirements"
+          />
+          <label for="file-input" class="drop-zone" id="drop-zone">
+            <div class="drop-zone-content">
+              <span class="icon" aria-hidden="true">📄</span>
+              <p class="drop-text">
+                Drag and drop your resume here, or
+                <span class="browse-link">browse</span>
+              </p>
+              <p id="file-requirements" class="requirements-text">
+                Supported formats: PDF, DOCX, DOC
+              </p>
+            </div>
+          </label>
+        </div>
+
+        <div id="status-area" role="status" aria-live="polite"></div>
+      </form>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
