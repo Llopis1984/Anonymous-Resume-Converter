@@ -1,0 +1,10 @@
+node_modules/
+verification/
+*.log
+.DS_Store
+coverage/
+dist/
+.env
+.env.*
+.jules/secret.txt
+!.env.example
