@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'self';"
+    />
+    <title>Anonymous Resume Converter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Anonymous Resume Converter</h1>
+    </header>
+
+    <main>
+      <form id="upload-form" class="upload-zone">
+        <label for="resume-upload" class="upload-label">
+          <span class="upload-title">Upload your resume</span>
+          <span class="upload-hint">Drag and drop or click to select</span>
+        </label>
+        <input
+          type="file"
+          id="resume-upload"
+          class="visually-hidden"
+          accept=".pdf,.docx,.doc"
+          aria-describedby="file-requirements"
+        />
+        <p id="file-requirements" class="text-small">
+          Accepted formats: PDF, DOCX, DOC
+        </p>
+      </form>
+
+      <div id="status-region" role="status" aria-live="polite"></div>
+    </main>
+
+    <footer>
+      <p>&copy; 2024 Anonymous Resume Converter. Privacy Focused.</p>
+    </footer>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
